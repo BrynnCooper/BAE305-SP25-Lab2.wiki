@@ -1,16 +1,3 @@
-
-Table 3: 
-**Verify Resistors**
-|Expected Value|Actual Value|
-|----------|----------|
-|4.7|4.655|
-|6.8|6.75|
-|15|14.72|
-|220|217.5|
-|2.2|1.74|
-
-
-
 # BAE305-SP25-Lab2
 Elizabeth’s and Brynn's Lab 2 Report
 # Laboratory Report for Lab 2 of BAE305 Spring 2024
@@ -24,10 +11,10 @@ The goal of this lab is to learn how to determine voltage and current through an
 
 # Materials
 
-Soldering Station
-Piece of Solder: Tin Wire
-Solder Protoboard
-8 resistors
+* Soldering Station
+* Piece of Solder: Tin Wire
+* Solder Protoboard
+* 8 resistors
 
 # Assembly Procedures
 Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
@@ -63,15 +50,24 @@ This section deals with the method for obtaining your results. Make sure to be c
    
 2. The results obtained for step 1.2 of this lab are shown in the table below.
 
-Table 2
 **Current through circuit**
 |Voltage (V)|Current(mA)|
 |----------|----------|
-|10||1.22|
+|10|1.22|
 ##
 
 
-3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
+3. The results obtained for step 1.3 of this lab are shown in the table below.
+
+**Verify Resistors**
+|Expected Value|Actual Value|
+|----------|----------|
+|4.7|4.655|
+|6.8|6.75|
+|15|14.72|
+|220|217.5|
+|2.2|1.74|
+
 
 # Discussion
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
