@@ -7,7 +7,7 @@ Elizabeth’s and Brynn's Lab 2 Report
 
 # Summary
 
-The goal of this lab is to learn how to determine voltage and current through an electric circuit and how to apply Kirchoff's voltage law, Kirchoff's current law, and Ohm's law. We measured current and voltage using a series circuit, soldering, a prototype parallel circuit and the superposition theorem. Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
+The goal of this lab is to learn how to determine voltage and current through an electric circuit and how to apply Kirchoff's voltage law, Kirchoff's current law, and Ohm's law. We measured current and voltage using a series circuit, soldering, a prototype parallel circuit and the superposition theorem. 
 
 # Materials
 
@@ -20,7 +20,12 @@ The goal of this lab is to learn how to determine voltage and current through an
 Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 
-1. What *YOU* did. How *YOU* did it.
+1. After testing the resistor values with the DMM, we assembled the circuit pictured below: 
+![image](https://github.com/user-attachments/assets/88ec461e-b954-4363-aee2-12b683ba3f2d)
+
+To assemble this, we put the resistors in series by overlapping one end of each resister with one end of the next one. We also put one end of R1 in the positive terminal and one end of R3 in the negative terminal. 
+
+
 2. We solder the resistors to a solder bread board.
 - We set the temperature of the soldering iron to 700 &deg;C.
 - We tinned the soldering iron.
