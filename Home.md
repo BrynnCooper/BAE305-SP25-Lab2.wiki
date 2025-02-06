@@ -17,33 +17,62 @@ The goal of this lab is to learn how to determine voltage and current through an
 * 8 resistors
 
 # Assembly Procedures
-Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 
+**Part 1:** 
 1. After testing the resistor values with the DMM, we assembled the circuit pictured below: 
+
 ![image](https://github.com/user-attachments/assets/88ec461e-b954-4363-aee2-12b683ba3f2d)
 
 To assemble this, we put the resistors in series by overlapping one end of each resister with one end of the next one. We also put one end of R1 in the positive terminal and one end of R3 in the negative terminal. 
 
 
-2. We solder the resistors to a solder bread board.
+2. Next, we soldered the resistors and one end of two wires to a solder bread board.
 - We set the temperature of the soldering iron to 700 &deg;C.
 - We tinned the soldering iron.
 - We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
 
+**Part 2:** 
+2. To prepare for part 2 of the lab, we assembled the parallel circuit shown below on our breadboard. 
 
+![image](https://github.com/user-attachments/assets/cd3e34ed-6910-4431-9fb7-3d627644b14e)
+
+To assemble this circuit, we connected R1 in series with R2 and R3, and we put R4 and R5 in parallel with R2 and R3 on the breadboard. We then connected the resistors to the positive and negative terminals with wires. Our assembled circuit is pictured below: 
+
+**Part 2.3: Thevenin and Norton**
+1. We removed R5 from the circuit. 
 # Test Equipment
 1. Fluke 87 V Digital Multimeter
 2. D.C. Power Supply
 
 # Test Procedures
 This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
-* To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
-* To measure the capacitance of the capacitor we used the DMM in mode X.
+
+**Part 1 - Series Circuit**
+1. First, we used the DMM to verify resistor values by attaching the positive lead to terminal 1 of a resistor and attaching the negative lead to terminal 2 of a resistor and repeating this for every resistor. 
+
+2. Next, we used the DMM to measure the voltage drop across each resistor connecting the positive and negative leads of the DMM to terminals 1 and 2 of each resistor and measuring the voltage. This put the DMM in parallel with the resistor it was measuring to measure the voltage drop accurately. 
+
+3. Next, we measured the current in the circuit by putting the DMM in series with the other elements. We did this by attaching the DMM between the power supply and the circuit. 
+
+**Part 2 - Parallel Circuit**
+1. First, we used the DMM to verify resistor values by attaching the positive lead to terminal 1 of a resistor and attaching the negative lead to terminal 2 of a resistor and repeating this for every resistor.
+
+2. Next, we verified that the DC Power Supply was within 0.1V of the stated voltage by attaching the wires from the power supply to the DMM and measuring the voltage. 
+
+3. Next, we measured the current through all of the resistors in the circuit by interrupting the flow of the current between each resistor with the DMM. Below is a specific description of how we measured each individual current: 
+* I1: The DMM was attached to one terminal of R1 and 1 terminal of R2. 
+* I2/3: The DMM was attached to one terminal of R2 and one terminal of R3. 
+* I4: The DMM was attached to one terminal of R4 and ground. 
+* I5/IL: The DMM was attached to one terminal of R5 and ground. 
+
+**Part 2.2 - KVL**
+1. We measured the voltages across all of the resistors in the circuit by attaching the positive and negative leads of the DMM to each of the resistors terminals and measuring the voltages. 
+
+**Part 2.3 - Thevenin and Norton**
 
 
 # Test Results
-1. The results obtained for step 1.1 of this lab are shown in the table below.
+The results obtained for step 1.1 of this lab are shown in the table below.
 
 **Voltage Drop Across Resistors**
 |Expected Resistor Value (&Omega;)|Actual Resistor Value (&Omega;)|Voltage Drop (V)|
@@ -77,7 +106,7 @@ This section deals with the method for obtaining your results. Make sure to be c
 # Discussion
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
 
-We were able to measure all the resistors and found out that only R5's value was not whithin the tolerance as shown in table X
+Discussion Question 1: Yes, the measured currents are in agreement with Kirchoff's Current Law. 
 
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
