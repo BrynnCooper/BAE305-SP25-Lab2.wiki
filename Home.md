@@ -1,19 +1,3 @@
-Welcome to the BAE305-SP25-Lab2 wiki!
-
-Table 1: 
-**Voltage Drop Across Resistors**
-|Expected Resistor Value (&Omega;)|Actual Resistor Value (&Omega;)|Voltage Drop (V)|
-|----------|----------|----------|
-|1k|1.007k|1.224|
-|2.2k|2.001k|2.676|
-|5.1k|5.006k|6.093|
-
-Table 2
-**Current through circuit**
-|Voltage (V)|Current(mA)|
-|----------|----------|
-|10||1.22|
-##
 
 Table 3: 
 **Verify Resistors**
@@ -55,14 +39,6 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 - We tinned the soldering iron.
 - We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
 
-![A test image](https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg)
-
-Or perhaps a nicer smaller, centered image like this (using html):
-
-<p align="center">
-  <img src=https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg width=50%>
-</p>
-
 
 # Test Equipment
 1. Fluke 87 V Digital Multimeter
@@ -73,47 +49,27 @@ This section deals with the method for obtaining your results. Make sure to be c
 * To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
 * To measure the capacitance of the capacitor we used the DMM in mode X.
 
-If your lab requires code then this sections should be the one that describes the code. Like this:
-```c++
-void recvWithEndMarker() {
-    static byte ndx = 0;
-    char endMarker = '\n';
-    char rc;
-    
-    while (mySerial.available() > 0 && newData == false) {
-        rc = mySerial.read();
 
-        if (rc != endMarker) {
-            receivedChars[ndx] = rc;
-            ndx++;
-            if (ndx >= numChars) {
-                ndx = numChars - 1;
-            }
-        }
-        else {
-            receivedChars[ndx] = '\0'; // terminate the string
-            ndx = 0;
-            newData = true;
-        }
-    }
-}
-```
 # Test Results
-The results obtained for step 1.1 of this lab are shown in the table below.
+1. The results obtained for step 1.1 of this lab are shown in the table below.
 
-**Resistor Values Table**
-|Expected Value (&Omega;)|Measured Value (&Omega;)|Within Tolerance|
+**Voltage Drop Across Resistors**
+|Expected Resistor Value (&Omega;)|Actual Resistor Value (&Omega;)|Voltage Drop (V)|
 |----------|----------|----------|
-|100K|99.89K|Yes|
-|21|45|No|
+|1k|1.007k|1.224|
+|2.2k|2.001k|2.676|
+|5.1k|5.006k|6.093|
+
    
 2. The results obtained for step 1.2 of this lab are shown in the table below.
 
-**Capacitor Values Table**
-|Expected Value (&mu;F)|Measured Value (&mu;F)|Within Tolerance|
-|----------|----------|----------|
-|1|1.05|Yes|
-|0.0002|0.032|No|
+Table 2
+**Current through circuit**
+|Voltage (V)|Current(mA)|
+|----------|----------|
+|10||1.22|
+##
+
 
 3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
 
