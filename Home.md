@@ -39,14 +39,15 @@ To assemble this, we put the resistors in series by overlapping one end of each 
 To assemble this circuit, we connected R1 in series with R2 and R3, and we put R4 and R5 in parallel with R2 and R3 on the breadboard. We then connected the resistors to the positive and negative terminals with wires. Our assembled circuit is pictured below: 
 
 **Part 2.3: Thevenin and Norton**
-1. We removed R5 from the circuit. This did not change the Voltage in the circuit, but now the current only goes through either R2 and R3 or R4, not R5. 
+1. We removed R5 from the circuit. This did not change the Voltage in the circuit, but now the current only goes through either R2 and R3 or R4, not R5.
+2. Next, we set the DMM in DC current mode and connected it to the terminals of R4  to create a short circuit and measure the Norton Current. 
+3. Finally, we removed the Power Supply leads from the circuit and replaced it with one wire joining R1 with R3 and R4. 
 
 # Test Equipment
 1. Fluke 87 V Digital Multimeter
 2. D.C. Power Supply
 
 # Test Procedures
-This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
 
 **Part 1 - Series Circuit**
 1. First, we used the DMM to verify resistor values by attaching the positive lead to terminal 1 of a resistor and attaching the negative lead to terminal 2 of a resistor and repeating this for every resistor. 
@@ -70,7 +71,7 @@ This section deals with the method for obtaining your results. Make sure to be c
 1. We measured the voltages across all of the resistors in the circuit by attaching the positive and negative leads of the DMM to each of the resistors terminals and measuring the voltages. 
 
 **Part 2.3 - Thevenin and Norton**
-
+1. We measured the voltage across R4 by connecting each wire of the DMM to each of the terminals of R4. 
 
 # Test Results
 The results obtained for step 1.1 of this lab are shown in the table below.
@@ -103,11 +104,27 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 |220|217.5|
 |2.2|1.74|
 
+**Part 2.3: Thevenin-Norton Equivalents**
+| |Measured|Calcuated|
+|----------|----------|----------|
+|Thevenin VOltage|9.64V|9.9V|
+|Norton Current|2.58A|2.55A|
+|Thevenin/Norton Resistance|3.775(&Omega;)|3.8(&Omega;)|
+
+
+
 
 # Discussion
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
 
-Discussion Question 1: Yes, the measured currents are in agreement with Kirchoff's Current Law. 
+Discussion Question 1: Are the measured currents in agreement with Kirchoff's Current Law?
+ Yes, the measured currents are in agreement with Kirchoff's Current Law. 
+
+Discussion Question 2: Compare the measured values and the calculated values. Are these in agreement with Kirchoff's Law? 
+
+Discussion Question 3: Calculate the power delivered by the power supply and the power dissipated by every resistor. Is the power delivered by the power supply equal to the total power dissipated? 
+
+Discussion Question 4: Using circuit analysis, calculate RTH, IN, and VTH, and compare them with the measured values. Are the calculated values in agreement with the measured values?
 
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
