@@ -18,7 +18,7 @@ The goal of this lab is to learn how to determine voltage and current through an
 
 # Assembly Procedures
 
-**Part 1:** 
+**Part 1: Series Circuit** 
 1. After testing the resistor values with the DMM, we assembled the circuit pictured below: 
 
 ![image](https://github.com/user-attachments/assets/88ec461e-b954-4363-aee2-12b683ba3f2d)
@@ -31,7 +31,7 @@ To assemble this, we put the resistors in series by overlapping one end of each 
 - We tinned the soldering iron.
 - We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
 
-**Part 2:** 
+**Part 2: Parallel Circuit** 
 2. To prepare for part 2 of the lab, we assembled the parallel circuit shown below on our breadboard. 
 
 ![image](https://github.com/user-attachments/assets/cd3e34ed-6910-4431-9fb7-3d627644b14e)
@@ -39,7 +39,8 @@ To assemble this, we put the resistors in series by overlapping one end of each 
 To assemble this circuit, we connected R1 in series with R2 and R3, and we put R4 and R5 in parallel with R2 and R3 on the breadboard. We then connected the resistors to the positive and negative terminals with wires. Our assembled circuit is pictured below: 
 
 **Part 2.3: Thevenin and Norton**
-1. We removed R5 from the circuit. 
+1. We removed R5 from the circuit. This did not change the Voltage in the circuit, but now the current only goes through either R2 and R3 or R4, not R5. 
+
 # Test Equipment
 1. Fluke 87 V Digital Multimeter
 2. D.C. Power Supply
