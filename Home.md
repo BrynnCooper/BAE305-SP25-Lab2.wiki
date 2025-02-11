@@ -22,6 +22,7 @@ The goal of this lab is to learn how to determine voltage and current through an
 1. After testing the resistor values with the DMM, we assembled the circuit pictured below: 
 
 ![image](https://github.com/user-attachments/assets/88ec461e-b954-4363-aee2-12b683ba3f2d)
+
 _Figure 1. Series Circuit, Lab 2 Instructions_
 
 To assemble this, we put the resistors in series by overlapping one end of each resistor with one end of the next one. We also put one end of R1 in the positive terminal and one end of R3 in the negative terminal. 
@@ -39,6 +40,7 @@ To assemble this, we put the resistors in series by overlapping one end of each 
 2. To prepare for part 2 of the lab, we assembled the parallel circuit shown below on our breadboard. 
 
 ![image](https://github.com/user-attachments/assets/cd3e34ed-6910-4431-9fb7-3d627644b14e)
+
 _Figure 2. Series-Parallel Circuit, Lab 2 Instructions_
 
 To assemble this circuit, we connected R1 in series with R2 and R3, and we put R4 and R5 in parallel with R2 and R3 on the breadboard. We then connected the resistors to the positive and negative terminals with wires. Our assembled circuit is pictured below: 
