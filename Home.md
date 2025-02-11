@@ -85,7 +85,20 @@ To assemble this circuit, we connected R1 in series with R2 and R3, and we put R
 3. To measure Thevenin / Norton Resistance we short-circuited the power supply and sed the DMM to measure ohms.
 
 # Test Results
-The results obtained for step 1.1 of this lab are shown in the table below.
+
+**Part 1 - Series Circuit**
+
+**Use DMM to Verify Resistor Values**
+|Expected Resistor Value (&Omega;)|Actual Resistor Value (&Omega;)|
+|----------|----------|
+|1k|1.007k|
+|2.2k|2.2001k|
+|2.2k|2.175k|
+|5.1k|5.006k|
+|4.7k|4.656k|
+|6.8k|6.76k|
+|15k|14.73k|
+|220|217.6k|
 
 **Voltage Drop Across Resistors**
 |Expected Resistor Value (&Omega;)|Actual Resistor Value (&Omega;)|Voltage Drop (V)|
