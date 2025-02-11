@@ -133,6 +133,7 @@ To assemble this circuit, we connected R1 in series with R2 and R3, and we put R
 |I4|0.02|
 |I5/IL|1.63|
 
+
 **Part 2.2: KVL**
 
 **Expected and Calculated Voltage Drop for Each Resistor**
@@ -142,6 +143,7 @@ To assemble this circuit, we connected R1 in series with R2 and R3, and we put R
 |V2|1.115|1.156|
 |V3|2.43|2.55|
 |V4|3.5|3.59|
+
 
 **Part 2.3: Thevenin-Norton Equivalents**
 
