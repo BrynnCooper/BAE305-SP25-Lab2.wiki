@@ -152,9 +152,7 @@ To assemble this circuit, we connected R1 in series with R2 and R3, and we put R
 |----------|----------|----------|
 |Thevenin Voltage|9.64V|9.9V|
 |Norton Current|2.58A|2.55A|
-|Thevenin/Norton Resistance|3.775(&Omega;)|3.8(&Omega;)|
-
-
+|Thevenin/Norton Resistance|3.775 k(&Omega;)|3.8 k(&Omega;)|
 
 
 # Discussion
@@ -171,25 +169,31 @@ Yes, the measured values and calculated values are in agreement with Kirchoff's 
 **Discussion Question 3: Calculate the power delivered by the power supply and the power dissipated by every resistor. Is the power delivered by the power supply equal to the total power dissipated?**
 
 Power is equal to the current multiplied by the voltage. When calculating the power dissipated by every resistor we found the following:
-* P1 = 1.82 x 10^-3 x 8.554 = 0.01556 W
-* P2 = 0.17 x 1.115 x 10^-3 = 1.96 x 10^-3 W
-* P3 = 0.17 x 10^-3 x 2.43 = 4.131 x 10^-4 W
-* P4 = 0.02 x 10^-3 x 3.5 = 7 x 10^-5 W
-* P5=1.63 x 10^-3 x 3.59 = 0.00585 W
+* $P1 = 1.82 x 10^-3 x 8.554 = 0.01556 W$
+* $P2 = 0.17 x 1.115 x 10^-3 = 1.96 x 10^-3 W$
+* $P3 = 0.17 x 10^-3 x 2.43 = 4.131 x 10^-4 W$
+* $P4 = 0.02 x 10^-3 x 3.5 = 7 x 10^-5 W$
+* $P5=1.63 x 10^-3 x 3.59 = 0.00585 W$
+
 The sum of the power dissipated in every resistor is 0.03 W. 
 We also found the total power delivered by the power supply by using the same formula P = VA.
-* P_total = (15.495 V) x (3.64 * 10^-3) = .05
+
+* $P_t = (15.495 V) x (3.64 * 10^-3) = .05 W$
+
 Therefore, the power delivered by the power supply is roughly equal to the total power dissipated.
  
 **Discussion Question 4: Using circuit analysis, calculate RTH, IN, and VTH, and compare them with the measured values. Are the calculated values in agreement with the measured values?**
 
-To calculate Thevenin/Norton Resistance we used the resistances in series and parallel equations on the circuit. First, resistances in series are
+To calculate Thevenin Resistance, we removed R4 from the circuit, labeling the top point a, and bottom point b, leaving them unconnected. Then we added R2 and R3 in series and used the parallel resistance equation with R1 to find the Thevenin Resistance of 3.8 Ohms.
+$R_p = (1/R1 + 1/R2 + …) ^-1$
 
+To find Thevenin Voltage, we first calculated the total resistance in the circuit which we found as 24.5 k&Omega;. Using Ohm’s Law V=IR, we used total voltage input (12 V) divided by total resistance to equal our current value of 0.5 mA. We then needed to find R_eq by using resistance laws, combining R2, R3, and R4 to find R_eq = 19.8 k &Omega;. We finally use V = IR again, multiplying 19.8 k&Omega; x 0.5 mA to find V_Th = 9.9 V.
 
+To calculate for Thevenin Current, we simply used the Norton Equivalence equation I_N = V_Th / R_Th to divide our found Voltage by Resistance which gave us 2.55 A.
 
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+We found that our calculated values were in agreement with the measured values.
 
-Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
+One unintentional design decision that affected our results happened during soldering. Our group accidentally made the solder too big on one of the connections, touching the melting tin onto another circuit unknowingly. This caused our protoboard to not read any voltages and be short-circuited. This is because the solder created an additional electrical connection between two nodes, and created a bridge between two points that should have been isolated. Thankfully, it was easy enough to go back in with the solder and remove some so it didn’t touch multiple nodes, but it sheds some light on the fact that small mistakes like that can make or break the integrity of the circuit. 
 
 # Conclusion
 
