@@ -32,6 +32,9 @@ To assemble this, we put the resistors in series by overlapping one end of each 
 - We tinned the soldering iron.
 - We made contact with the soldering iron, the component to be soldered, and some solder. Below is a picture.
 
+![image](https://github.com/user-attachments/assets/d35396af-b3d7-4352-a9e6-ac00dde4cc5f)
+
+
 **Part 2: Parallel Circuit** 
 2. To prepare for part 2 of the lab, we assembled the parallel circuit shown below on our breadboard. 
 
@@ -39,6 +42,8 @@ To assemble this, we put the resistors in series by overlapping one end of each 
 _Figure 2. Series-Parallel Circuit, Lab 2 Instructions_
 
 To assemble this circuit, we connected R1 in series with R2 and R3, and we put R4 and R5 in parallel with R2 and R3 on the breadboard. We then connected the resistors to the positive and negative terminals with wires. Our assembled circuit is pictured below: 
+
+![image](https://github.com/user-attachments/assets/c21f6f2f-3e24-49a7-a121-9cbd28e76ddc)
 
 **Part 2.3: Thevenin and Norton**
 1. We removed R5 from the circuit. This did not change the voltage in the circuit, but now the current only goes through either R2 and R3 or R4, not R5.
