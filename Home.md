@@ -151,7 +151,7 @@ Therefore, the power delivered by the power supply is roughly equal to the total
  
 **Discussion Question 4: Using circuit analysis, calculate RTH, IN, and VTH, and compare them with the measured values. Are the calculated values in agreement with the measured values?**
 
-
+To calculate Thevenin/Norton Resistance we used the resistances in series and parallel equations on the circuit. First, resistances in series are
 
 
 
