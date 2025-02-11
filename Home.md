@@ -145,9 +145,9 @@ To assemble this circuit, we connected R1 in series with R2 and R3, and we put R
 |V4|3.5|3.59|
 
 
-**Part 2.3: Thevenin-Norton Equivalents**
+**Part 2.3: Thevenin and Norton**
 
-|Thevenin-Norton Equivalents|
+**Thevenin-Norton Equivalents**
 | |Measured|Calcuated|
 |----------|----------|----------|
 |Thevenin Voltage|9.64V|9.9V|
