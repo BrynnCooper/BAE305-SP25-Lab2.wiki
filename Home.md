@@ -22,24 +22,26 @@ The goal of this lab is to learn how to determine voltage and current through an
 1. After testing the resistor values with the DMM, we assembled the circuit pictured below: 
 
 ![image](https://github.com/user-attachments/assets/88ec461e-b954-4363-aee2-12b683ba3f2d)
+_Figure 1. Series Circuit, Lab 2 Instructions_
 
-To assemble this, we put the resistors in series by overlapping one end of each resister with one end of the next one. We also put one end of R1 in the positive terminal and one end of R3 in the negative terminal. 
+To assemble this, we put the resistors in series by overlapping one end of each resistor with one end of the next one. We also put one end of R1 in the positive terminal and one end of R3 in the negative terminal. 
 
 
-2. Next, we soldered the resistors and one end of two wires to a solder bread board.
-- We set the temperature of the soldering iron to 700 &deg;C.
+2. Next, we soldered the resistors and one end of two wires to a solder breadboard.
+- We set the temperature of the soldering iron to 520 &deg;C.
 - We tinned the soldering iron.
-- We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
+- We made contact with the soldering iron, the component to be soldered, and some solder. Below is a picture.
 
 **Part 2: Parallel Circuit** 
 2. To prepare for part 2 of the lab, we assembled the parallel circuit shown below on our breadboard. 
 
 ![image](https://github.com/user-attachments/assets/cd3e34ed-6910-4431-9fb7-3d627644b14e)
+_Figure 2. Series-Parallel Circuit, Lab 2 Instructions_
 
 To assemble this circuit, we connected R1 in series with R2 and R3, and we put R4 and R5 in parallel with R2 and R3 on the breadboard. We then connected the resistors to the positive and negative terminals with wires. Our assembled circuit is pictured below: 
 
 **Part 2.3: Thevenin and Norton**
-1. We removed R5 from the circuit. This did not change the Voltage in the circuit, but now the current only goes through either R2 and R3 or R4, not R5.
+1. We removed R5 from the circuit. This did not change the voltage in the circuit, but now the current only goes through either R2 and R3 or R4, not R5.
 2. Next, we set the DMM in DC current mode and connected it to the terminals of R4  to create a short circuit and measure the Norton Current. 
 3. Finally, we removed the Power Supply leads from the circuit and replaced it with one wire joining R1 with R3 and R4. 
 
@@ -54,21 +56,21 @@ To assemble this circuit, we connected R1 in series with R2 and R3, and we put R
 
 2. Next, we used the DMM to measure the voltage drop across each resistor connecting the positive and negative leads of the DMM to terminals 1 and 2 of each resistor and measuring the voltage. This put the DMM in parallel with the resistor it was measuring to measure the voltage drop accurately. 
 
-3. Next, we measured the current in the circuit by putting the DMM in series with the other elements. We did this by attaching the DMM between the power supply and the circuit. 
+3. Next, we measured the current in the circuit by putting the DMM in series with the other elements. We did this by attaching the DMM between the power supply and the circuit.
 
 **Part 2 - Parallel Circuit**
 1. First, we used the DMM to verify resistor values by attaching the positive lead to terminal 1 of a resistor and attaching the negative lead to terminal 2 of a resistor and repeating this for every resistor.
 
 2. Next, we verified that the DC Power Supply was within 0.1V of the stated voltage by attaching the wires from the power supply to the DMM and measuring the voltage. 
 
-3. Next, we measured the current through all of the resistors in the circuit by interrupting the flow of the current between each resistor with the DMM. Below is a specific description of how we measured each individual current: 
+3. Next, we measured the current through all of the resistors in the circuit by **interrupting the flow of the current** between each resistor with the DMM. Below is a specific description of how we measured each individual current: 
 * I1: The DMM was attached to one terminal of R1 and 1 terminal of R2. 
 * I2/3: The DMM was attached to one terminal of R2 and one terminal of R3. 
 * I4: The DMM was attached to one terminal of R4 and ground. 
 * I5/IL: The DMM was attached to one terminal of R5 and ground. 
 
 **Part 2.2 - KVL**
-1. We measured the voltages across all of the resistors in the circuit by attaching the positive and negative leads of the DMM to each of the resistors terminals and measuring the voltages. 
+1. We measured the voltages across all of the resistors in the circuit by attaching the positive and negative leads of the DMM to each of the resistor terminals and measuring the voltages. 
 
 **Part 2.3 - Thevenin and Norton**
 1. We measured the voltage across R4 by connecting each wire of the DMM to each of the terminals of R4. 
@@ -115,14 +117,29 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 
 
 # Discussion
-Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
 
 Discussion Question 1: Are the measured currents in agreement with Kirchoff's Current Law?
- Yes, the measured currents are in agreement with Kirchoff's Current Law. 
+ Yes, the measured currents are in agreement with Kirchoff's Current Law. This law states that the total current entering a node equals the sum of current flowing out of the node. We know that it is an agreement because I_2/3 + I_4 + I_5 = I1. For example, 0.17 + 0.02 + 1.63 = 1.82 mA.
 
 Discussion Question 2: Compare the measured values and the calculated values. Are these in agreement with Kirchoff's Law? 
+Yes, the measured values and calculated values are in agreement with Kirchoff's Voltage Law. This law states that the sum of all voltages around a node in a closed loop on a circuit is zero. We know this because V1 + V2 + V3 = 12V which was the voltage supplied in the D.C. Power Supply. Furthermore, V4 is an additional voltage of 3.5 V.
+
 
 Discussion Question 3: Calculate the power delivered by the power supply and the power dissipated by every resistor. Is the power delivered by the power supply equal to the total power dissipated? 
+
+Power is equal to the current multiplied by the voltage. When calculating the power dissipated by every resistor we found the following:
+* P1 = 1.82 x 10^-3 x 8.554 = 0.01556 W
+* P2 = 0.17 x 1.115 x 10^-3 = 1.96 x 10^-3 W
+* P3 = 0.17 x 10^-3 x 2.43 = 4.131 x 10^-4 W
+* P4 = 0.02 x 10^-3 x 3.5 = 7 x 10^-5 W
+* P5=1.63 x 10^-3 x 3.59 = 0.00585 W
+The sum of the power dissipated in every resistor is 0.03 W. 
+We also found the total power delivered by the power supply by using the same formula P = VA.
+* P_total = (15.495 V) x (3.64 * 10^-3) = .05
+Therefore, the power delivered by the power supply is roughly equal to the total power dissipated.
+ 
+
+
 
 Discussion Question 4: Using circuit analysis, calculate RTH, IN, and VTH, and compare them with the measured values. Are the calculated values in agreement with the measured values?
 
