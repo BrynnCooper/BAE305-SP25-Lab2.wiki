@@ -138,10 +138,9 @@ We also found the total power delivered by the power supply by using the same fo
 * P_total = (15.495 V) x (3.64 * 10^-3) = .05
 Therefore, the power delivered by the power supply is roughly equal to the total power dissipated.
  
-
-
-
 Discussion Question 4: Using circuit analysis, calculate RTH, IN, and VTH, and compare them with the measured values. Are the calculated values in agreement with the measured values?
+
+
 
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
