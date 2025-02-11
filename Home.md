@@ -192,9 +192,11 @@ Did you make any design decisions that had an impact on the results? How did the
 Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
 
 # Conclusion
-Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
 
-In summary, we measured the resistance using the DMM we found out that most of the resistors fell within the tolerance.
-We also used a sensor and an Arduino controller to read a physical value. The error was acceptable/ too large. I think the resistance and capacitance measurements were long and repetitive, a better use of this time would have been to use the mathematical options of the oscilloscope.
+In conclusion, the purpose of this lab was to apply what we have learned about series and parallel circuits and analyze them with Kirchhoff's Voltage Law, Kirchhoff's Current Law, and Thevenin's theorem. In the first part of this lab, we learned how to solder a basic series circuit. Next, we constructed a parallel circuit and applied KCL to verify our measured values for current and KVL to verify our measured values for voltage. Finally, we used Thevenin's theorem to verify our measured values for the short circuit that we created. 
+
+Our biggest takeaway from this lab was how to assemble series and parallel circuits on our breadboard. This required some trial and error since we were out of practice, but we were able to successfully construct our circuits by the end of class. We also struggled calculating some of the Thevenin and Norton values, but we were able to figure it out after some in class discussion. 
+
+
 
 
