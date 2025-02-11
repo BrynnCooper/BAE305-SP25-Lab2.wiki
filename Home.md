@@ -86,7 +86,7 @@ To assemble this circuit, we connected R1 in series with R2 and R3, and we put R
 
 # Test Results
 
-**Part 1 - Series Circuit**
+**Part 1: Series Circuit**
 
 **Use DMM to Verify Resistor Values**
 |Expected Resistor Value (&Omega;)|Actual Resistor Value (&Omega;)|
@@ -107,18 +107,14 @@ To assemble this circuit, we connected R1 in series with R2 and R3, and we put R
 |2.2k|2.001k|2.676|
 |5.1k|5.006k|6.093|
 
-   
-2. The results obtained for step 1.2 of this lab are shown in the table below.
 
 **Current through circuit**
 |Voltage (V)|Current(mA)|
 |----------|----------|
 |10|1.22|
-##
 
 
-3. The results obtained for step 1.3 of this lab are shown in the table below.
-
+**Part 2: Parallel Circuit**
 **Verify Resistors**
 |Expected Value|Actual Value|
 |----------|----------|
@@ -126,7 +122,23 @@ To assemble this circuit, we connected R1 in series with R2 and R3, and we put R
 |6.8|6.75|
 |15|14.72|
 |220|217.5|
-|2.2|1.74|
+|2.2|2.174|
+
+**Currents Through Resistors**
+|Current Label|Measured Value|
+|----------|----------|
+|I1|1.82|
+|I2/3|0.17|
+|I4|0.02|
+|I5/IL|1.63|
+
+**Part 2.2: KVL**
+|Voltage|Measured Magnitude (V)|Calcuated Voltages (V)|
+|----------|----------|----------|
+|V1|8.45|8.554|
+|V2|1.115|1.156|
+|V3|2.43|2.55|
+|V4|3.5|3.59|
 
 **Part 2.3: Thevenin-Norton Equivalents**
 | |Measured|Calcuated|
