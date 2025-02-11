@@ -115,6 +115,7 @@ To assemble this circuit, we connected R1 in series with R2 and R3, and we put R
 
 
 **Part 2: Parallel Circuit**
+
 **Verify Resistors**
 |Expected Value|Actual Value|
 |----------|----------|
@@ -133,6 +134,8 @@ To assemble this circuit, we connected R1 in series with R2 and R3, and we put R
 |I5/IL|1.63|
 
 **Part 2.2: KVL**
+
+**Expected and Calculated Voltage Drop for Each Resistor**
 |Voltage|Measured Magnitude (V)|Calcuated Voltages (V)|
 |----------|----------|----------|
 |V1|8.45|8.554|
@@ -141,9 +144,11 @@ To assemble this circuit, we connected R1 in series with R2 and R3, and we put R
 |V4|3.5|3.59|
 
 **Part 2.3: Thevenin-Norton Equivalents**
+
+|Thevenin-Norton Equivalents|
 | |Measured|Calcuated|
 |----------|----------|----------|
-|Thevenin VOltage|9.64V|9.9V|
+|Thevenin Voltage|9.64V|9.9V|
 |Norton Current|2.58A|2.55A|
 |Thevenin/Norton Resistance|3.775(&Omega;)|3.8(&Omega;)|
 
