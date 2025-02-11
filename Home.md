@@ -129,12 +129,12 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 
  Yes, the measured currents are in agreement with Kirchoff's Current Law. This law states that the total current entering a node equals the sum of current flowing out of the node. We know that it is an agreement because I_2/3 + I_4 + I_5 = I1. For example, 0.17 + 0.02 + 1.63 = 1.82 mA.
 
-**Discussion Question 2: Compare the measured values and the calculated values. Are these in agreement with Kirchoff's Law? **
+**Discussion Question 2: Compare the measured values and the calculated values. Are these in agreement with Kirchoff's Law?**
 
 Yes, the measured values and calculated values are in agreement with Kirchoff's Voltage Law. This law states that the sum of all voltages around a node in a closed loop on a circuit is zero. We know this because V1 + V2 + V3 = 12V which was the voltage supplied in the D.C. Power Supply. Furthermore, V4 is an additional voltage of 3.5 V.
 
 
-**Discussion Question 3: Calculate the power delivered by the power supply and the power dissipated by every resistor. Is the power delivered by the power supply equal to the total power dissipated? **
+**Discussion Question 3: Calculate the power delivered by the power supply and the power dissipated by every resistor. Is the power delivered by the power supply equal to the total power dissipated?**
 
 Power is equal to the current multiplied by the voltage. When calculating the power dissipated by every resistor we found the following:
 * P1 = 1.82 x 10^-3 x 8.554 = 0.01556 W
