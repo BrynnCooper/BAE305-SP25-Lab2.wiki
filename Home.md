@@ -81,6 +81,8 @@ To assemble this circuit, we connected R1 in series with R2 and R3, and we put R
 
 **Part 2.3 - Thevenin and Norton**
 1. We measured the voltage across R4 by connecting each wire of the DMM to each of the terminals of R4. 
+2. We measured the Norton Current by putting the DMM to DC current and connected each wire of the DMM in series with the circuit
+3. To measure Thevenin / Norton Resistance we short-circuited the power supply and sed the DMM to measure ohms.
 
 # Test Results
 The results obtained for step 1.1 of this lab are shown in the table below.
@@ -148,6 +150,8 @@ We also found the total power delivered by the power supply by using the same fo
 Therefore, the power delivered by the power supply is roughly equal to the total power dissipated.
  
 **Discussion Question 4: Using circuit analysis, calculate RTH, IN, and VTH, and compare them with the measured values. Are the calculated values in agreement with the measured values?**
+
+
 
 
 
